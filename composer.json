@@ -1,0 +1,15 @@
+{
+  "name": "iguan/iguan",
+  "version:": "1.0.0",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Iguan\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=5.6",
+    "mustangostang/spyc": "0.6.2",
+    "phpseclib/phpseclib": "~2.0"
+  }
+}
