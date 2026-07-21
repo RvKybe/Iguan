@@ -37,7 +37,7 @@ class RemoteSocketClient extends RemoteClient
      * @param CommonAuth $commonAuth an extra data for authorization on remote
      *                   if null - no auth
      */
-    public function write($payload, CommonAuth $commonAuth = null)
+    public function write($payload, ?CommonAuth $commonAuth = null)
     {
         //auth must be sent only once in first message per connect
         if (!$this->authSent) {
@@ -58,7 +58,7 @@ class RemoteSocketClient extends RemoteClient
      * @param CommonAuth $commonAuth
      * @return string auth
      */
-    private function getAuthPreamble(CommonAuth $commonAuth = null)
+    private function getAuthPreamble(?CommonAuth $commonAuth = null)
     {
         if ($commonAuth !== null) {
             $authType = pack('C', $commonAuth->getType());

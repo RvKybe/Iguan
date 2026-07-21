@@ -41,7 +41,7 @@ class Event
      * @param EventBundle|null $bundle if specified, event
      * will be initialized with bundle data (@see Event::unpack()).
      */
-    public function __construct(EventBundle $bundle = null)
+    public function __construct(?EventBundle $bundle = null)
     {
         $this->bundle = new EventBundle();
         $this->bundle->setClass(static::class);

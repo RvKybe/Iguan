@@ -64,7 +64,7 @@ class RemoteCommunicateStrategy extends CommunicateStrategy
      * @param DataDecoder $decoder a decoder to decode received payload data.
      *                    Ensure, that events are received in supported by passed decoding method.
      */
-    public function __construct(RemoteClient $remoteClient, DataEncoder $encoder = null, DataDecoder $decoder = null)
+    public function __construct(RemoteClient $remoteClient, ?DataEncoder $encoder = null, ?DataDecoder $decoder = null)
     {
         $this->remoteClient = $remoteClient;
 

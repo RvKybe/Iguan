@@ -15,7 +15,7 @@ use Exception;
  */
 class JsonException extends EncodeDecodeException
 {
-    public function __construct(Exception $previous = null)
+    public function __construct(?Exception $previous = null)
     {
         $message = $this->decodeErrorMessage();
         $code = json_last_error();
